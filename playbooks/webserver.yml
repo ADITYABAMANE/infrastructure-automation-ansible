@@ -1,0 +1,8 @@
+---
+- name: Configure Web Servers using Roles
+  hosts: web
+  become: true
+  roles:
+    - users
+    - webserver
+

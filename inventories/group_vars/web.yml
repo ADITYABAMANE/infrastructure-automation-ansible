@@ -1,0 +1,7 @@
+---
+web_package: nginx
+web_service: nginx
+
+nginx_port: 8080
+nginx_message: "Hello from Ansible Template"
+

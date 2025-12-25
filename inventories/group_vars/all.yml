@@ -1,0 +1,6 @@
+---
+users:
+  - name: devuser
+    groups: sudo
+  - name: appuser
+    groups: sudo

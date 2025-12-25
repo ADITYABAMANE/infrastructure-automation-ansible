@@ -1,0 +1,9 @@
+---
+- name: Create user accounts
+  user:
+    name: "{{ item.name }}"
+    groups: "{{ item.groups }}"
+    append: yes
+    state: present
+  loop: "{{ users }}"
+

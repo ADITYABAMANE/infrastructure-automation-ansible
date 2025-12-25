@@ -1,0 +1,7 @@
+---
+- name: Deploy nginx configuration from template
+  template:
+    src: nginx.conf.j2
+    dest: /etc/nginx/conf.d/custom.conf
+  notify: restart nginx
+

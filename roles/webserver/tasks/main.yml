@@ -1,0 +1,15 @@
+---
+- name: Install web package
+  apt:
+    name: "{{ web_package }}"
+    state: present
+    update_cache: yes
+
+- name: Start and enable web service
+  service:
+    name: "{{ web_service }}"
+    state: started
+    enabled: true
+
+- import_tasks: configure.yml
+
